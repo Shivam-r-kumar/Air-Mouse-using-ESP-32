@@ -1,4 +1,4 @@
-# 🖱️ ESP32 Air Mouse using MPU6500
+# ESP32 Air Mouse using MPU6500
 
 This project turns an **ESP32** into a **wireless BLE Air Mouse** using the **MPU6500 IMU sensor**.  
 It detects motion in 3D space (accelerometer + gyro) and moves the cursor accordingly.  
@@ -6,7 +6,7 @@ Shaking the sensor triggers a **left click**.
 
 ---
 
-## 🧰 Components Used
+## Components Used
 - ESP32 Development Board
 - MPU6500 / MPU6050 IMU Sensor (I2C)
 - BLE-capable device (Laptop, Tablet, Phone)
@@ -15,7 +15,7 @@ Shaking the sensor triggers a **left click**.
 
 ---
 
-## 🔌 Pin Connections
+## Pin Connections
 
 ### ESP32 ↔ MPU6500
 | ESP32 Pin | MPU6500 Pin |
@@ -29,7 +29,7 @@ Shaking the sensor triggers a **left click**.
 
 ---
 
-## ⚙️ Code Overview
+## Code Overview
 - **BLE Mouse Setup**: `BleMouse` library handles Bluetooth HID connection
 - **Sensor Initialization**: Configures MPU6500 registers via I2C
 - **Motion Reading**:
